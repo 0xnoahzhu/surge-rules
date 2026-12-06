@@ -31,6 +31,7 @@ DOMAIN-KEYWORD,datadoghq
 DOMAIN-KEYWORD,ddog
 DOMAIN-SUFFIX,stripe.com
 DOMAIN-SUFFIX,stripe.network
+DOMAIN-SUFFIX,hcaptcha.com
 DOMAIN-KEYWORD,claude
 DOMAIN-SUFFIX,ai.com
 DOMAIN-SUFFIX,chatgpt.com
