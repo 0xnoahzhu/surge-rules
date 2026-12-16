@@ -1,3 +1,6 @@
+PROCESS-NAME,/Applications/Claude.app/,include-children
+PROCESS-NAME,claude,include-children
+PROCESS-NAME,/Users/*/.local/share/claude/versions/*,include-children
 DOMAIN,cdn.usefathom.com
 DOMAIN,servd-anthropic-website.b-cdn.net
 DOMAIN-SUFFIX,github.com
