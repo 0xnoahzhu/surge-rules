@@ -41,6 +41,7 @@ DOMAIN-SUFFIX,ai.com
 DOMAIN-SUFFIX,chatgpt.com
 DOMAIN-SUFFIX,googleapis.com
 DOMAIN-SUFFIX,google.com
+DOMAIN-SUFFIX,googleusercontent.com
 DOMAIN-SUFFIX,gvt1.com
 DOMAIN-SUFFIX,algolia.net
 DOMAIN-SUFFIX,api.statsig.com
